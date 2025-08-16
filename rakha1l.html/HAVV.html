@@ -1,0 +1,56 @@
+ <!DOCTYPE html>
+ <html>
+ <head>
+   <title>Form Registrasi</title>
+ </head>
+ <body>
+ 
+   <h1>Formulir Pendaftaran Ektrakurikuler</h1> 
+
+   <form action="proses.php" method="POST" enctype="multipart/form-data">
+     <label for="nama">Nama Lengkap:</label><br>
+     <input type="text" id="nama" name="nama" required><br><br>
+ 
+     <label for="email">Email:</label><br>
+     <input type="email" id="email" name="email" required><br><br>
+ 
+     <label for="password">Jurusan:</label><br>
+     <input type="password" id="password" name="password" required><br><br>
+ 
+     <label>Jenis Kelamin:</label><br>
+     <input type="radio" name="gender" value="Laki-laki" required> Laki-laki
+     <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+
+     <label>Pilihan Ekstrakurikuler:</label><br>
+     <input type="checkbox" name="hobi[]" value="VOLLEYBALL"> VOLLEYBALL
+     <input type="checkbox" name="hobi[]" value="BASKETBALL"> BASKETBALL
+     <input type="checkbox" name="hobi[]" value="ESPORTS GAME"> ESPORTS GAME<br><br>
+     <input type="checkbox" name="hobi[]" value="KARATE"> KARATE
+     <input type="checkbox" name="hobi[]" value="FUTSAL"> FUTSAL
+     <input type="checkbox" name="hobi[]" value="BANJARI"> BANJARI<br><br>
+
+ 
+     <label for="kelas">Pilih Kelas:</label><br>
+     <select name="kelas" id="kelas" required>
+       <option value="">--Pilih Kelas--</option>
+       <option value="XI RPL 1">XI RPL 1</option>
+       <option value="XI RPL 2">XI RPL 2</option>
+       <option value="XI RPL 3">XI RPL 3</option>
+       <option value="XI TKJ 1">XI TKJ 1</option>
+       <option value="XI TKJ 2">XI TKJ 2</option>
+       <option value="XI TKJ 3">XI TKJ 3</option>
+       <option value="XI TKJ 4">XI TKJ 4</option>
+       <option value="XI TKJ 5">XI TKJ 5</option>
+     </select><br><br>
+ 
+     <label for="foto">Upload Foto:</label><br>
+     <input type="file" name="foto" accept="image/*"><br><br>
+ 
+     <label for="MINAT DAN BAKAR">MINAT DAN BAKAT:</label><br>
+     <textarea name="MINAT DAN BAKAT" id="MINAT DAN BAKATt" rows="4" cols="40"required></textarea><br><br>
+
+     <input type="submit" value="Kirim">
+   </form>
+ 
+ </body>
+ </html>
